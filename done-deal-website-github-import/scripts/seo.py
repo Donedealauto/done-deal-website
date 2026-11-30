@@ -4,9 +4,8 @@ from html import escape
 from json import dumps
 from xml.etree.ElementTree import Element, SubElement, tostring
 
-# This is the only hostname attached to the production Pages project.
-# Update this origin when a custom domain is confirmed live.
-ORIGIN = "https://done-deal-website.pages.dev"
+# Public production domain attached to the Cloudflare Pages project.
+ORIGIN = "https://donedealautogroup.com"
 NAME = "Done Deal Auto Group"
 CARD_PATH = "/assets/done-deal-open-road-share.jpg"
 CARD_ALT = "The white and blue Done Deal Auto Group logo centered over an open road."
